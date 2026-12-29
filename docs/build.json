@@ -1,0 +1,23 @@
+{
+ "campus": {
+  "elements": 10331,
+  "roof_panels": 858,
+  "canopy_panels": 192,
+  "trees": 265,
+  "dogs_shown": 170
+ },
+ "satellite": {
+  "elements": 885,
+  "roof_panels": 72,
+  "canopy_panels": 40,
+  "trees": 0,
+  "dogs_shown": 19
+ },
+ "beach-outpost": {
+  "elements": 53,
+  "roof_panels": 0,
+  "canopy_panels": 0,
+  "trees": 0,
+  "dogs_shown": 5
+ }
+}

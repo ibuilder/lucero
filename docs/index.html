@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lucero dog sanctuary</title>
+<meta name="description" content="A concept dog sanctuary campus in Puerto Rico: 3D model, plan set, business plan and pro forma."><meta property="og:title" content="Lucero dog sanctuary"><meta property="og:description" content="A concept campus for 154 dogs in Puerto Rico, with satellite shelters and a beach trailer."><meta property="og:image" content="https://ibuilder.github.io/lucero/cover.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito+Sans:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fffdf6,#10292e);--ink:light-dark(#14323a,#f3f0e4);--soft:light-dark(#4b666c,#b4c8c6);--line:light-dark(#d8dccb,#2f5057);--sun:light-dark(#ffd45e,#6a5312);--coral:light-dark(#c23a2c,#ff927d);--sea:light-dark(#0f6d74,#7fd6d2);--panel:light-dark(#ffffff,#173940)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fredoka,"Nunito Sans",sans-serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}h1{font-size:clamp(32px,5vw,50px)}h2{font-size:clamp(28px,4vw,40px);margin-bottom:12px}h3{font-size:21px}
+p{margin:0 0 14px;max-width:68ch}a{color:var(--sea)}
+.band{padding:clamp(32px,5vw,64px) max(16px,calc((100vw - 1200px)/2))}
+button,select{font:700 16px "Nunito Sans",system-ui,sans-serif;min-height:44px;padding:0 15px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);border-radius:22px;cursor:pointer}
+button[aria-pressed=true]{background:#c23a2c;border-color:#c23a2c;color:#fff}
+:focus-visible{outline:3px solid var(--sea);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>nav{display:flex;gap:4px 22px;flex-wrap:wrap;padding:6px max(16px,calc((100vw - 1200px)/2));background:var(--sun)}nav a{min-height:44px;display:flex;align-items:center;text-decoration:none;font-weight:700;color:var(--ink)}nav a[aria-current]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}</style><nav><a href="index.html" aria-current="page">Overview</a><a href="plan.html">Business plan</a><a href="models.html">3D models</a><a href="drawings.html">Drawings</a><a href="https://github.com/ibuilder/lucero">GitHub</a></nav>
+<style>
+#head{padding:20px max(16px,calc((100vw - 1200px)/2)) 14px}#head p{margin:6px 0 0;color:var(--soft)}
+#stage{position:relative;height:min(68vh,720px);min-height:400px;background:#86cadd}#stage canvas{display:block;touch-action:none}
+#load{position:absolute;inset:0;display:grid;place-content:center;text-align:center;color:#14323a;padding:16px;font-weight:700}
+#card{position:absolute;left:12px;bottom:12px;max-width:min(340px,calc(100% - 24px));background:#fffdf6;color:#14323a;padding:10px 14px;border-radius:14px;font-size:15px;line-height:1.4}#card b{display:block;font:600 19px Fredoka,sans-serif}#card small{display:block;font-size:13px;margin-top:4px;color:#4b666c}
+#ctl{padding:14px max(16px,calc((100vw - 1200px)/2)) 22px;display:flex;flex-wrap:wrap;gap:12px 28px}.row{display:flex;flex-wrap:wrap;gap:8px}.row[hidden]{display:none}#key{flex-basis:100%;align-items:center;gap:6px 16px;font-size:14px;font-weight:700}#key span::before{content:"";display:inline-block;width:22px;height:5px;border-radius:3px;background:var(--c);margin-right:7px;vertical-align:middle}
+</style>
+<header id="head"><h1>Lucero dog sanctuary</h1><p>A campus for 154 dogs near Yabucoa, Puerto Rico, four satellite shelters, and a trailer for the beach. Drag to turn, pinch to zoom, tap a building.</p></header>
+<div id="stage"><div id="load"><p id="msg">Loading the campus</p></div><div id="card" hidden></div></div>
+<div id="ctl">
+<div class="row" id="models" role="group" aria-label="Place"><button data-m="campus" aria-pressed="true">Campus</button><button data-m="satellite" aria-pressed="false">Satellite</button><button data-m="beach-outpost" aria-pressed="false">Beach outpost</button></div>
+<div class="row" role="group" aria-label="Show"><button id="roof" aria-pressed="false">Lift the roofs</button><button id="mep" aria-pressed="false">Pipes and ducts</button><button id="ug" aria-pressed="false">Underground</button></div>
+<div class="row" id="key" hidden><span style="--c:#2f6fd6">Water and fire</span><span style="--c:#8a5a2b">Sewer</span><span style="--c:#18a0a8">Storm</span><span style="--c:#7fb8f0">Rain harvest</span><span style="--c:#e03a2a">Power</span><span style="--c:#f39a1e">Data</span></div>
+<div class="row" id="phases" role="group" aria-label="Phase"><button data-p="1" aria-pressed="false">Phase 1</button><button data-p="2" aria-pressed="false">Phase 2</button><button data-p="3" aria-pressed="true">All phases</button></div>
+<div class="row" id="jump"><select id="go" aria-label="Go to a building"><option value="">Whole campus</option><option>Welcome center</option><option>Hospital</option><option>Intake and quarantine</option><option>Casa 1</option><option>Puppy house</option><option>Training hall and refuge</option><option>Cottage 3</option><option>Staff house</option><option>Service barn</option></select></div>
+</div>
+<style>
+.sun{background:var(--sun)}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:20px 48px;margin-top:18px}.two p{margin:6px 0 0}
+</style>
+<style>.get{list-style:none;padding:0;margin:18px 0 0;max-width:none;border-top:1.5px solid var(--line)}.get li{margin:0;border-bottom:1.5px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 20px;padding:14px 0;align-items:center}.get a{font-weight:700;font-size:18px;min-height:32px}.get span{grid-column:1;color:var(--soft)}.get b{grid-column:2;grid-row:1/3}</style>
+<section class="band"><h2>Read it, open it, take it apart</h2><ul class="get">
+<li><a href="plan.html">Business plan</a><span>Need, site, program, costs, grants, risks</span></li>
+<li><a href="lucero-pro-forma.xlsx" download>Pro forma</a><span>Working Excel file. Change an input and every sheet follows</span><b>39 KB</b></li>
+<li><a href="drawings.html">Drawing set</a><span>62 sheets: site, buildings, structure, services, power</span><b><a href="drawings/lucero-plan-set.pdf" download>4 MB PDF</a></b></li>
+<li><a href="models.html">IFC models</a><span>Campus, satellite, trailer and each building, for Revit, Archicad or Solibri</span></li>
+<li><a href="https://github.com/ibuilder/lucero">Source code</a><span>Python that builds every model, sheet and number, through the open-source <a href="https://github.com/ibuilder/massing">Massing</a> engine</span></li></ul></section>
+<section class="band sun"><h2>The campus sits on high ground, not on the beach</h2>
+<p>Dead Dog Beach has changed since it got its name, and that changed the design.</p>
+<div class="two"><div><h3>The beach is nearly clear</h3><p>After 15 years of patrols, The Sato Project says Playa Lucía is <a href="https://thesatoproject.org/our-mission-tsp">almost empty of dogs</a>. It also bought land in Caguas in 2024 for <a href="https://www.thesatoproject.org/sanctuary">its own sanctuary</a>.</p></div>
+<div><h3>The sea already took it once</h3><p>Hurricane Maria <a href="https://www.foxnews.com/us/puerto-ricos-stray-dog-packs-killed-by-hurricane">swept the dogs there away</a> in 2017. Nothing fixed belongs on that shore, so the outpost rolls out before a storm.</p></div>
+<div><h3>The need moved inland</h3><p>The island has about 500,000 strays by common estimates and <a href="https://thesatoproject.org/our-mission-tsp">five municipal shelters</a> for 78 towns. Surgery and local shelters reach more dogs than one big kennel.</p></div></div></section>
+<style>
+#shots{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}#shots figure{flex:0 0 min(860px,88vw);scroll-snap-align:start;margin:0}#shots img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:8px;background:#fff}#shots figcaption{padding-top:8px;font-weight:700}.nav{display:flex;gap:8px;margin:0 0 14px}
+</style>
+<section class="band"><h2>Thirteen of the 62 plan sheets</h2><p>Every cut comes from the same model you see above. The full set covers each building, phase 1 foundations and roof framing, plus roads, water, sewer, storm drains and power.</p>
+<div class="nav"><button id="prev">Previous</button><button id="next">Next</button></div><div id="shots" tabindex="0" aria-label="Plan sheets"></div></section>
+<style>
+.bars{display:grid;gap:16px;margin:20px 0 26px}.bars div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;font-weight:700}.bars i{grid-column:1/-1;height:22px;border-radius:11px;background:var(--line);overflow:hidden}.bars i::before{content:"";display:block;height:100%;width:var(--w);background:var(--c);border-radius:11px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:18px 28px;margin:20px 0}.facts strong{display:block;font:600 38px/1 Fredoka,sans-serif;color:var(--coral)}
+.sea{background:light-dark(#d9f0ec,#0b2125)}
+</style>
+<section class="band sea"><h2>$57.9 million to raise, then $6.2 million a year in gifts</h2>
+<p>The yearly gap is the hard part. The Sato Project, the best-known rescue here, <a href="https://projects.propublica.org/nonprofits/organizations/453743534">raised $2.6 million in 2024</a>. So the plan starts with a small pilot and adds a phase only when its running costs are pledged.</p>
+<div class="bars" id="cap"></div>
+<div class="facts" id="facts"></div>
+<p>Figures are concept estimates in future dollars, with 15% contingency and no debt. None of it is funded.</p></section>
+<style>ul{padding-left:20px;max-width:72ch}li{margin-bottom:10px}</style>
+<section class="band"><h2>What is still open</h2><ul>
+<li><strong>No land yet.</strong> The hillside is invented. A real parcel will change the levels, roads and cost.</li>
+<li><strong>No engineer has checked it.</strong> Wind, earthquake, soil, landslide and drainage design are still to do, and nobody knows yet what water, power or sewer reaches the road.</li>
+<li><strong>The refuge is not a certified storm shelter.</strong> Certification needs its own design.</li>
+<li><strong>No partner has agreed.</strong> The Sato Project and the four towns have not been approached.</li>
+<li><strong>Lucero is a working name.</strong> Check it before registering anything.</li></ul></section>
+<script>
+{const F=[['C-101','Campus site plan'],['C-104','Phasing plan'],['A-104','Casa, the dog pavilion'],['S-114','Casa foundations'],['S-124','Casa roof framing'],['A-102','Veterinary hospital'],['C-103','Water and fire protection'],['C-105','Sewer and treatment'],['C-107','Power, data and lighting'],['E-001','Power one-line diagram'],['C-108','Roads and fire access'],['C-201','Satellite on a one-cuerda lot'],['B-101','Beach outpost']];
+const s=document.querySelector('#shots');s.innerHTML=F.map(([n,t])=>`<figure><img loading="lazy" src="sheets/${n}.jpg" alt="${t}, sheet ${n}" width="1870" height="1210"><figcaption>${n}, ${t}</figcaption></figure>`).join('');
+const go=d=>s.scrollBy({left:d*(s.firstElementChild.offsetWidth+14),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});document.querySelector('#prev').onclick=()=>go(-1);document.querySelector('#next').onclick=()=>go(1);s.onkeydown=e=>{if(e.key==='ArrowRight'){go(1);e.preventDefault()}if(e.key==='ArrowLeft'){go(-1);e.preventDefault()}};
+document.querySelector('#cap').innerHTML=[['Pilot and phase 1, opens 2030',25.1,'#e2604a'],['Phase 2 and two satellites, opens 2032',15.9,'#e0a21f'],['Phase 3 and two satellites, opens 2034',16.9,'#2f9e94']].map(([t,v,c])=>`<div><span>${t}</span><span>$${v} million</span><i style="--w:${v/25.1*100}%;--c:${c}"></i></div>`).join('');
+document.querySelector('#facts').innerHTML=[['7,500','spay and neuter surgeries a year by 2035'],['1,635','dogs rehomed a year by 2035'],['191','dogs in care on an average day'],['72','full-time jobs']].map(([a,b])=>`<div><strong>${a}</strong>${b}</div>`).join('')}
+</script>
+<script src="vendor/three-147.min.js"></script><script src="vendor/OrbitControls-147.js"></script><script src="viewer.js"></script>
+</body></html>

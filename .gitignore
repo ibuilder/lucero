@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+env.sh
+art/stub.html
+art/sheets/E-102.jpg

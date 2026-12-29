@@ -1,0 +1,250 @@
+[
+ {
+  "no": "G-001",
+  "title": "Cover and sheet index"
+ },
+ {
+  "no": "G-002",
+  "title": "Program, assumptions and permits"
+ },
+ {
+  "no": "G-003",
+  "title": "Door, window and equipment counts"
+ },
+ {
+  "no": "G-004",
+  "title": "Model checks"
+ },
+ {
+  "no": "C-101",
+  "title": "Campus site plan"
+ },
+ {
+  "no": "C-102",
+  "title": "Grading and storm water"
+ },
+ {
+  "no": "C-103",
+  "title": "Water and fire protection plan"
+ },
+ {
+  "no": "C-104",
+  "title": "Phasing plan"
+ },
+ {
+  "no": "C-105",
+  "title": "Sewer and treatment plan"
+ },
+ {
+  "no": "C-106",
+  "title": "Sewer profiles"
+ },
+ {
+  "no": "C-107",
+  "title": "Power, data and site lighting plan"
+ },
+ {
+  "no": "C-108",
+  "title": "Roads and fire access plan"
+ },
+ {
+  "no": "C-201",
+  "title": "Satellite shelter: one-cuerda lot"
+ },
+ {
+  "no": "C-501",
+  "title": "Utility and road details"
+ },
+ {
+  "no": "B-101",
+  "title": "Beach outpost at Playa Luc\u00eda"
+ },
+ {
+  "no": "A-101",
+  "title": "Welcome and adoption center: floor plan"
+ },
+ {
+  "no": "A-102",
+  "title": "Veterinary hospital and spay-neuter clinic: floor plan"
+ },
+ {
+  "no": "A-103",
+  "title": "Intake and quarantine: floor plan"
+ },
+ {
+  "no": "A-104",
+  "title": "Casa, dog pavilion (five built): floor plan"
+ },
+ {
+  "no": "A-105",
+  "title": "Puppy and mother house: floor plan"
+ },
+ {
+  "no": "A-106",
+  "title": "Forever cottage (six built): floor plan"
+ },
+ {
+  "no": "A-107",
+  "title": "Training hall and storm refuge: floor plan"
+ },
+ {
+  "no": "A-108",
+  "title": "Staff and volunteer house: floor plan"
+ },
+ {
+  "no": "A-109",
+  "title": "Service barn and energy center: floor plan"
+ },
+ {
+  "no": "A-110",
+  "title": "Satellite shelter prototype: floor plan"
+ },
+ {
+  "no": "A-201",
+  "title": "Welcome and adoption center: elevations and section"
+ },
+ {
+  "no": "A-202",
+  "title": "Veterinary hospital and spay-neuter clinic: elevations and section"
+ },
+ {
+  "no": "A-203",
+  "title": "Intake and quarantine: elevations and section"
+ },
+ {
+  "no": "A-204",
+  "title": "Casa, dog pavilion (five built): elevations and section"
+ },
+ {
+  "no": "A-205",
+  "title": "Puppy and mother house: elevations and section"
+ },
+ {
+  "no": "A-206",
+  "title": "Forever cottage (six built): elevations and section"
+ },
+ {
+  "no": "A-207",
+  "title": "Training hall and storm refuge: elevations and section"
+ },
+ {
+  "no": "A-208",
+  "title": "Staff and volunteer house: elevations and section"
+ },
+ {
+  "no": "A-209",
+  "title": "Service barn and energy center: elevations and section"
+ },
+ {
+  "no": "A-210",
+  "title": "Satellite shelter prototype: elevations and section"
+ },
+ {
+  "no": "A-501",
+  "title": "Kennel suite: enlarged plan"
+ },
+ {
+  "no": "S-101",
+  "title": "Structure: loads and typical wall section"
+ },
+ {
+  "no": "S-111",
+  "title": "Welcome and adoption center: foundation plan"
+ },
+ {
+  "no": "S-112",
+  "title": "Veterinary hospital: foundation plan"
+ },
+ {
+  "no": "S-113",
+  "title": "Intake and quarantine: foundation plan"
+ },
+ {
+  "no": "S-114",
+  "title": "Casa, dog pavilion (five built): foundation plan"
+ },
+ {
+  "no": "S-115",
+  "title": "Service barn and energy center: foundation plan"
+ },
+ {
+  "no": "S-121",
+  "title": "Welcome and adoption center: roof framing plan"
+ },
+ {
+  "no": "S-122",
+  "title": "Veterinary hospital: roof framing plan"
+ },
+ {
+  "no": "S-123",
+  "title": "Intake and quarantine: roof framing plan"
+ },
+ {
+  "no": "S-124",
+  "title": "Casa, dog pavilion (five built): roof framing plan"
+ },
+ {
+  "no": "S-125",
+  "title": "Service barn and energy center: roof framing plan"
+ },
+ {
+  "no": "S-501",
+  "title": "Structural details"
+ },
+ {
+  "no": "S-601",
+  "title": "Structural quantities, phase 1"
+ },
+ {
+  "no": "E-001",
+  "title": "Power one-line diagram"
+ },
+ {
+  "no": "E-002",
+  "title": "Load and feeder schedule"
+ },
+ {
+  "no": "E-003",
+  "title": "Storm backup power"
+ },
+ {
+  "no": "E-101",
+  "title": "Welcome and adoption center: services"
+ },
+ {
+  "no": "E-102",
+  "title": "Veterinary hospital and spay-neuter clinic: services"
+ },
+ {
+  "no": "E-103",
+  "title": "Intake and quarantine: services"
+ },
+ {
+  "no": "E-104",
+  "title": "Casa, dog pavilion (five built): services"
+ },
+ {
+  "no": "E-105",
+  "title": "Puppy and mother house: services"
+ },
+ {
+  "no": "E-106",
+  "title": "Forever cottage (six built): services"
+ },
+ {
+  "no": "E-107",
+  "title": "Training hall and storm refuge: services"
+ },
+ {
+  "no": "E-108",
+  "title": "Staff and volunteer house: services"
+ },
+ {
+  "no": "E-109",
+  "title": "Service barn and energy center: services"
+ },
+ {
+  "no": "E-110",
+  "title": "Satellite shelter prototype: services"
+ }
+]
